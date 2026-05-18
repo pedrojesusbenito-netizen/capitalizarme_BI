@@ -4,6 +4,21 @@ Librería de prompts reutilizables para flujos asistidos por IA. **Una fuente de
 
 > Política: prompts vacíos al scaffold inicial — solo la doctrina y el esquema. Se irán poblando según el [`ROADMAP.md`](../governance/ROADMAP.md) Hito 3.
 
+## Estado actual
+
+Primera siembra (2026-05-18):
+
+| Prompt | Sub-librería | Uso |
+|---|---|---|
+| [`deep-research/comuna-baseline.md`](./deep-research/comuna-baseline.md) | deep-research | Baseline de investigación profunda por comuna; alimenta `intelligence/comunas/<slug>/analysis.md`. |
+| [`deep-research/producto-hipotecario-benchmark.md`](./deep-research/producto-hipotecario-benchmark.md) | deep-research | Benchmark de un producto hipotecario con perfil teórico canónico. |
+| [`synthesis/deepdive-to-comuna-analysis.md`](./synthesis/deepdive-to-comuna-analysis.md) | synthesis | Convierte un deep-dive verificado en `intelligence/comunas/<slug>/analysis.md` válido. |
+| [`data-extraction/bcch-uf-monthly.md`](./data-extraction/bcch-uf-monthly.md) | data-extraction | Refresco mensual de `data/indicators/uf-monthly.yaml`. |
+| [`meta/staleness-detector.md`](./meta/staleness-detector.md) | meta | Identifica documentos vencidos o próximos a vencer. |
+| [`meta/missing-citations.md`](./meta/missing-citations.md) | meta | Audita un documento e identifica afirmaciones sin cita. |
+
+Próximos prompts (planificados, no creados aún): `comuna-one-pager` (advisory-drafting), `cmf-rates-extract` (data-extraction), `contradiction-finder` (meta).
+
 ---
 
 ## Sub-librerías

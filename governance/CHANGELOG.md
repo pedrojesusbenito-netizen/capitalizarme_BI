@@ -11,6 +11,25 @@ Formato: bloques cronológicos descendentes (más reciente arriba). Cada entrada
 
 ---
 
+## 2026-05-18 — Seed librería de prompts (6 prompts)
+
+**Autor:** pedro-benito
+**Capa:** prompts
+**Resumen:** primera siembra de la librería de prompts. Cubre deep-research (baseline de comuna, benchmark hipotecario), síntesis (deep-dive → análisis de comuna), data-extraction (UF mensual BCCh) y meta (detector de staleness, detector de afirmaciones sin cita). Pre-requisito para el pilot end-to-end de Cerrillos.
+**IDs afectados:**
+- `prompt-deep-research-comuna-baseline`
+- `prompt-deep-research-producto-hipotecario-benchmark`
+- `prompt-synthesis-deepdive-to-comuna-analysis`
+- `prompt-data-extraction-bcch-uf-monthly`
+- `prompt-meta-staleness-detector`
+- `prompt-meta-missing-citations`
+
+Cambios menores asociados:
+- `NAMING_CONVENTIONS.md` §4: agregada entrada `Cerrillos → cerrillos` (próxima comuna pilot).
+- `prompts/README.md`: párrafo "Estado actual" listando los 6 prompts sembrados.
+
+---
+
 ## 2026-05-18 — Fundación
 
 **Autor:** pedro-benito
