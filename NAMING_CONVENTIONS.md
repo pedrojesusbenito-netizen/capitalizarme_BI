@@ -76,6 +76,7 @@ Tabla canónica de comunas frecuentes:
 | Macul | `macul` |
 | Peñalolén | `penalolen` |
 | Huechuraba | `huechuraba` |
+| Cerrillos | `cerrillos` |
 | Concón | `concon` |
 | Viña del Mar | `vina-del-mar` |
 | Valparaíso | `valparaiso` |
