@@ -1,0 +1,137 @@
+# tags.yaml — Vocabulario controlado de tags
+#
+# Reglas:
+#   - kebab-case, ASCII.
+#   - Introducir un tag nuevo requiere PR meta/add-tag-<slug>.
+#   - Cada tag tiene descripción corta para que IA y humanos lo apliquen consistentemente.
+#   - Tags se aplican vía `tags: [...]` en el frontmatter de cada documento.
+
+# === Dominio: tributario y legal ===
+tax:
+  description: Cualquier contenido tributario chileno (SII, IVA, renta, ganancia de capital).
+dfl-2:
+  description: Decreto con Fuerza de Ley N°2 y sus beneficios para vivienda económica.
+renta-efectiva:
+  description: Régimen tributario por renta efectiva.
+renta-presunta:
+  description: Régimen tributario por renta presunta inmobiliaria.
+ganancia-capital:
+  description: Tratamiento de ganancia de capital en venta de inmuebles.
+contribuciones:
+  description: Contribuciones de bienes raíces, exenciones, sobretasas.
+legal-process:
+  description: Aspectos legales de la operación (escritura, promesa, CBR, hipoteca).
+ley-18101:
+  description: Ley de arrendamiento de predios urbanos.
+
+# === Dominio: financiamiento ===
+mortgage:
+  description: Cualquier contenido sobre mutuo hipotecario.
+cae:
+  description: Costo Anual Equivalente.
+mortgage-product:
+  description: Análisis de un producto bancario hipotecario específico.
+rate-sensitive:
+  description: Contenido cuya validez depende del nivel actual de tasas.
+ltv:
+  description: Loan-to-Value.
+financing-strategy:
+  description: Estrategia de estructura financiera para un perfil de inversionista.
+
+# === Dominio: macro ===
+macro:
+  description: Macroeconomía (UF, IPC, TPM, IMACEC).
+indicator:
+  description: Documento sobre un indicador específico.
+bcch-policy:
+  description: Política monetaria del Banco Central de Chile.
+
+# === Dominio: mercado ===
+sale-market:
+  description: Mercado de compraventa de inmuebles.
+rental-market:
+  description: Mercado de arriendo residencial.
+vacancy:
+  description: Vacancia, días en mercado, absorción.
+yield:
+  description: Rentabilidad por arriendo (bruta o neta).
+
+# === Dominio: urbano y plusvalía ===
+plan-regulador:
+  description: Plan Regulador Comunal o instrumento equivalente.
+plusvalia:
+  description: Análisis general de plusvalía.
+plusvalia-driver:
+  description: Driver específico de plusvalía (metro, vialidad, gentrificación, normativa).
+metro:
+  description: Impacto del Metro de Santiago u otras redes de transporte masivo.
+urban-renewal:
+  description: Renovación urbana o cambios de densidad.
+
+# === Dominio: comuna ===
+comuna-analysis:
+  description: Análisis sintetizado de una comuna específica.
+rm:
+  description: Región Metropolitana.
+non-rm:
+  description: Comuna o región fuera de RM.
+
+# === Dominio: segmento e inversor ===
+first-investor:
+  description: Inversionista primerizo.
+experienced-investor:
+  description: Inversionista con más de un activo.
+high-net-worth:
+  description: Inversionista de alto patrimonio.
+expat-investor:
+  description: Inversionista extranjero invirtiendo en Chile.
+local-investor:
+  description: Inversionista residente en Chile.
+short-horizon:
+  description: Horizonte de inversión menor a 5 años.
+long-horizon:
+  description: Horizonte de inversión mayor a 10 años.
+
+# === Dominio: tipo de activo ===
+asset-departamento:
+  description: Departamento.
+asset-casa:
+  description: Casa.
+asset-oficina:
+  description: Oficina.
+asset-comercial:
+  description: Local comercial.
+asset-multifamily:
+  description: Activo multifamily.
+asset-bodega:
+  description: Bodega o estacionamiento.
+
+# === Dominio: psicología y advisory ===
+behavioral:
+  description: Sesgos y heurísticas del inversionista.
+objection-handling:
+  description: Manejo de objeciones en conversaciones con clientes.
+investor-advisory:
+  description: Marco general de asesoría.
+
+# === Dominio: operacional ===
+sales-process:
+  description: Proceso de venta y cierre.
+client-communication:
+  description: Comunicación con cliente (scripts, follow-ups).
+risk-management:
+  description: Gestión de riesgo del portafolio del inversionista.
+deal-process:
+  description: Etapas operativas desde lead a escritura.
+
+# === Dominio: IA y metadata ===
+ai-prompt:
+  description: Prompt reutilizable.
+ai-session:
+  description: Sesión de IA registrada.
+rag-friendly:
+  description: Contenido optimizado para RAG.
+needs-review:
+  description: Marcado para revisión próxima.
+needs-source:
+  description: Falta fuente verificable.

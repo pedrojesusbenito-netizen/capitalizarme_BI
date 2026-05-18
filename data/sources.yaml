@@ -1,0 +1,193 @@
+# sources.yaml — Registro maestro de fuentes institucionales y especializadas
+#
+# Cada entrada describe una fuente que puede aparecer en `sources: [<tag>]` del frontmatter.
+# Para añadir una fuente: PR `meta/add-source-<slug>`.
+
+# === Tier 1 — Institucionales primarias ===
+
+bcch:
+  name: Banco Central de Chile
+  tier: 1
+  url: https://www.bcentral.cl/
+  data_portal: https://si3.bcentral.cl/Siete/
+  scope: [macro, monetary-policy, indicators]
+  notes: UF, IPC, TPM, IMACEC, expectativas, IPoM, EEE, EOF.
+
+cmf:
+  name: Comisión para el Mercado Financiero
+  tier: 1
+  url: https://www.cmfchile.cl/
+  scope: [banking, mortgage, regulation]
+  notes: Tasas de mercado, estados financieros bancarios, normativa.
+
+sii:
+  name: Servicio de Impuestos Internos
+  tier: 1
+  url: https://www.sii.cl/
+  scope: [tax, fiscal-appraisal]
+  notes: Circulares, oficios, avalúo fiscal, normativa tributaria.
+
+ine:
+  name: Instituto Nacional de Estadísticas
+  tier: 1
+  url: https://www.ine.gob.cl/
+  scope: [demographics, ipc, housing-census]
+  notes: Censo, IPC desagregado, empleo, vivienda.
+
+minvu:
+  name: Ministerio de Vivienda y Urbanismo
+  tier: 1
+  url: https://www.minvu.gob.cl/
+  scope: [housing-policy, subsidies, permits]
+
+cbr:
+  name: Conservador de Bienes Raíces
+  tier: 1
+  url: null
+  scope: [legal-records]
+  notes: Por jurisdicción comunal. URL específica por CBR.
+
+biblioteca-congreso:
+  name: Biblioteca del Congreso Nacional
+  tier: 1
+  url: https://www.bcn.cl/leychile/
+  scope: [legislation]
+
+# === Tier 2 — Especializadas verificables ===
+
+toctoc:
+  name: Toctoc
+  tier: 2
+  url: https://www.toctoc.com/
+  scope: [sale-prices, rental-prices, comuna-data]
+  notes: Indicadores de mercado por comuna. Acceso parcial gratuito.
+
+portal-inmobiliario:
+  name: Portal Inmobiliario
+  tier: 2
+  url: https://www.portalinmobiliario.com/
+  scope: [listings, sale-prices, rental-prices]
+
+yapo:
+  name: Yapo.cl
+  tier: 2
+  url: https://new.yapo.cl/
+  scope: [listings]
+
+mercado-libre-inmuebles:
+  name: Mercado Libre Inmuebles Chile
+  tier: 2
+  url: https://inmuebles.mercadolibre.cl/
+  scope: [listings]
+
+cchc:
+  name: Cámara Chilena de la Construcción
+  tier: 2
+  url: https://www.cchc.cl/
+  scope: [construction-stats, oferta, permits, sectoral-research]
+
+gfk:
+  name: GFK Adimark
+  tier: 2
+  url: https://www.gfk.com/
+  scope: [market-research]
+
+colliers:
+  name: Colliers International Chile
+  tier: 2
+  url: https://www.colliers.com/es-cl
+  scope: [market-reports, commercial]
+
+jll:
+  name: JLL Chile
+  tier: 2
+  url: https://www.jll.cl/
+  scope: [market-reports, commercial, multifamily]
+
+cushman:
+  name: Cushman & Wakefield Chile
+  tier: 2
+  url: https://www.cushmanwakefield.com/es-cl
+  scope: [market-reports, commercial]
+
+tinsa:
+  name: Tinsa
+  tier: 2
+  url: https://www.tinsa.cl/
+  scope: [valuations, market-reports]
+
+# === Tier 3 — Prensa y blogs ===
+
+diario-financiero:
+  name: Diario Financiero
+  tier: 3
+  url: https://www.df.cl/
+  scope: [news]
+
+la-tercera:
+  name: La Tercera
+  tier: 3
+  url: https://www.latercera.com/
+  scope: [news]
+
+el-mercurio:
+  name: El Mercurio
+  tier: 3
+  url: https://www.emol.com/
+  scope: [news]
+
+pulso:
+  name: Pulso
+  tier: 3
+  url: https://www.latercera.com/pulso/
+  scope: [news, economic-analysis]
+
+goplaceit:
+  name: Goplaceit
+  tier: 3
+  url: https://www.goplaceit.com/cl
+  scope: [listings, blog]
+
+# === Bancos (verificar vía simulador oficial) ===
+
+banco-bci:
+  name: BCI
+  tier: 2
+  url: https://www.bci.cl/
+  scope: [mortgage-products]
+
+banco-santander:
+  name: Santander Chile
+  tier: 2
+  url: https://banco.santander.cl/
+  scope: [mortgage-products]
+
+banco-estado:
+  name: BancoEstado
+  tier: 2
+  url: https://www.bancoestado.cl/
+  scope: [mortgage-products]
+
+banco-chile:
+  name: Banco de Chile
+  tier: 2
+  url: https://portales.bancochile.cl/
+  scope: [mortgage-products]
+
+banco-itau:
+  name: Itaú Chile
+  tier: 2
+  url: https://banco.itau.cl/
+  scope: [mortgage-products]
+
+banco-security:
+  name: Banco Security
+  tier: 2
+  url: https://www.bancosecurity.cl/
+  scope: [mortgage-products]
+
+banco-scotiabank:
+  name: Scotiabank Chile
+  tier: 2
+  url: https://www.scotiabankchile.cl/
+  scope: [mortgage-products]
